@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariage de Frédérike et Romain — 17 juillet 2027</title>
+    <!-- Chargement de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chargement des polices Google Fonts : Great Vibes et Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        script: ['"Great Vibes"', 'cursive'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        ivoire: '#faf5ec',
+                        creme: '#fffcf7',
+                        champagne: '#f1e4d1',
+                        or: '#b89456',
+                        bordeaux: {
+                            DEFAULT: '#6e1f30',
+                            hover: '#541523',
+                            light: '#f6eaed',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes fairePartEntree {
+            from {
+                opacity: 0;
+                transform: translateY(14px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .anim-entree {
+            animation: fairePartEntree 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+
+        .anim-entree-delai {
+            animation: fairePartEntree 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .anim-entree,
+            .anim-entree-delai {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+<body class="text-[#2e2426] font-sans antialiased min-h-screen flex flex-col justify-between selection:bg-bordeaux-light overflow-x-hidden" style="background: radial-gradient(circle at top, #fffdf9 0%, #faf5ec 52%, #f3e7dc 100%);">
+
+    <!-- Conteneur principal centré -->
+    <main class="flex-grow flex flex-col items-center justify-center px-4 pt-12 pb-8 sm:pt-16">
+        
+        <!-- En-tête : Alliances travaillées, Titre et Date -->
+        <header class="text-center mb-10 sm:mb-12 max-w-4xl mx-auto anim-entree">
+            <!-- Alliances entremêlées plus travaillées -->
+            <div class="flex justify-center mb-4" aria-hidden="true">
+                <svg class="w-24 h-12" viewBox="0 0 112 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="bordeauxMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#8b2b41" />
+                            <stop offset="55%" stop-color="#6e1f30" />
+                            <stop offset="100%" stop-color="#48101c" />
+                        </linearGradient>
+                        <linearGradient id="orDoux" x1="0%" y1="0%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#d5b87c" />
+                            <stop offset="50%" stop-color="#b89456" />
+                            <stop offset="100%" stop-color="#e3cb99" />
+                        </linearGradient>
+                    </defs>
+
+                    <!-- Anneau gauche (double filet sobre) -->
+                    <circle cx="43" cy="31" r="16.5" stroke="url(#bordeauxMetal)" stroke-width="3.2" />
+                    <circle cx="43" cy="31" r="13.2" stroke="url(#orDoux)" stroke-width="0.9" stroke-opacity="0.7" />
+
+                    <!-- Anneau droit -->
+                    <circle cx="69" cy="31" r="16.5" stroke="url(#bordeauxMetal)" stroke-width="3.2" />
+                    <circle cx="69" cy="31" r="13.2" stroke="url(#orDoux)" stroke-width="0.9" stroke-opacity="0.7" />
+
+                    <!-- Entrelacement propre -->
+                    <path d="M51.5 43.5 A16.5 16.5 0 0 0 60.5 43.5" stroke="#faf5ec" stroke-width="6.5" stroke-linecap="round" />
+                    <path d="M51.5 43.5 A16.5 16.5 0 0 0 60.5 43.5" stroke="url(#bordeauxMetal)" stroke-width="3.2" stroke-linecap="round" />
+                    <path d="M52.5 42.2 A13.2 13.2 0 0 0 59.5 42.2" stroke="url(#orDoux)" stroke-width="0.9" stroke-opacity="0.75" stroke-linecap="round" />
+
+                    <!-- Petit diamant facetté discret sur l'alliance gauche -->
+                    <path d="M38.5 14.5 L41.2 10.2 L44.8 10.2 L47.5 14.5 L43 18.2 Z" fill="#fffdf9" stroke="url(#orDoux)" stroke-width="1.2" stroke-linejoin="round" />
+                    <path d="M41.2 10.2 L43 14.5 L44.8 10.2 M38.5 14.5 L47.5 14.5" stroke="url(#orDoux)" stroke-width="0.8" />
+                </svg>
+            </div>
+
+            <h1 class="font-script text-[2.15rem] sm:text-5xl md:text-6xl lg:text-7xl font-normal text-[#2b1d20] mb-3 leading-tight px-2 sm:whitespace-nowrap">
+                Mariage de Frédérike et Romain
+            </h1>
+            
+            <div class="flex items-center justify-center gap-3 text-bordeaux">
+                <span class="h-[1px] w-10 bg-gradient-to-r from-transparent to-or/70"></span>
+                <p class="font-sans text-xs sm:text-sm font-normal tracking-[0.22em] uppercase text-[#5c484c]">
+                    17 juillet 2027
+                </p>
+                <span class="h-[1px] w-10 bg-gradient-to-l from-transparent to-or/70"></span>
+            </div>
+        </header>
+
+        <!-- Carte faire-part réchauffée -->
+        <div class="w-full max-w-xl bg-creme rounded-2xl shadow-[0_14px_40px_rgba(110,31,48,0.09),0_2px_8px_rgba(184,148,86,0.12)] border border-or/30 p-6 sm:p-10 relative z-10 anim-entree-delai">
+            
+            <form id="rsvp-form" class="space-y-8">
+                <!-- Configuration Web3Forms -->
+                <input type="hidden" name="access_key" id="access_key" value="5079a686-5961-4e91-b97c-3554d82eb9d7">
+                <input type="hidden" name="subject" value="Nouvelle réponse RSVP — Mariage de Frédérike et Romain">
+                <input type="hidden" name="from_name" value="Mariage Frédérike & Romain">
+                <!-- Anti-spam discret -->
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                <!-- Question 1 : Nom et prénom -->
+                <div class="space-y-2.5">
+                    <label for="nom_prenom" class="block text-sm sm:text-base font-medium text-[#2e2426]">
+                        1. Pourriez-vous indiquer votre nom et votre prénom&nbsp;? <span class="text-bordeaux">*</span>
+                    </label>
+                    <input 
+                        type="text" 
+                        id="nom_prenom" 
+                        name="Nom_et_Prenom" 
+                        required 
+                        placeholder="Ex. Camille Dupont"
+                        class="w-full px-4 py-3.5 rounded-xl bg-ivoire border border-champagne text-[#2e2426] placeholder-[#9c8c84] focus:outline-none focus:bg-white focus:border-bordeaux focus:ring-2 focus:ring-bordeaux/15 transition-all duration-200"
+                    >
+                </div>
+
+                <!-- Question 2 : Choix du menu (cartes façon faire-part) -->
+                <div class="space-y-3">
+                    <span class="block text-sm sm:text-base font-medium text-[#2e2426]">
+                        2. Quel menu souhaiteriez-vous déguster&nbsp;? <span class="text-bordeaux">*</span>
+                    </span>
+                    
+                    <div class="space-y-3.5">
+                        <!-- Option 1 -->
+                        <label class="group relative flex items-start gap-3.5 p-4 sm:p-5 rounded-2xl border border-champagne bg-gradient-to-br from-[#fffdf9] to-ivoire hover:border-bordeaux/50 hover:shadow-[0_6px_18px_rgba(110,31,48,0.06)] cursor-pointer transition-all duration-200 has-[:checked]:border-bordeaux has-[:checked]:bg-gradient-to-br has-[:checked]:from-bordeaux-light/85 has-[:checked]:to-[#fff8f9] has-[:checked]:shadow-[0_8px_22px_rgba(110,31,48,0.12)]">
+                            <input 
+                                type="radio" 
+                                name="Menu_choisi" 
+                                value="Brochette de picanha de bœuf, sauce chimichurri, gratin dauphinois" 
+                                required 
+                                class="peer sr-only"
+                            >
+                            <span class="mt-0.5 flex-shrink-0 w-5 h-5 rounded-full border-2 border-or/70 flex items-center justify-center peer-checked:border-bordeaux transition-colors">
+                                <span class="radio-dot w-2.5 h-2.5 rounded-full bg-bordeaux opacity-0 transition-opacity"></span>
+                            </span>
+                            <div class="flex-1 min-w-0">
+                                <div class="flex items-center justify-between gap-2 mb-1">
+                                    <span class="text-[11px] font-medium uppercase tracking-[0.16em] text-or">Option I</span>
+                                    <span class="text-[11px] text-[#7c6a66]">Terre</span>
+                                </div>
+                                <span class="block text-sm sm:text-[15px] font-normal text-[#2e2426] leading-snug">
+                                    Brochette de picanha de bœuf, sauce chimichurri, gratin dauphinois
+                                </span>
+                            </div>
+                        </label>
+
+                        <!-- Option 2 -->
+                        <label class="group relative flex items-start gap-3.5 p-4 sm:p-5 rounded-2xl border border-champagne bg-gradient-to-br from-[#fffdf9] to-ivoire hover:border-bordeaux/50 hover:shadow-[0_6px_18px_rgba(110,31,48,0.06)] cursor-pointer transition-all duration-200 has-[:checked]:border-bordeaux has-[:checked]:bg-gradient-to-br has-[:checked]:from-bordeaux-light/85 has-[:checked]:to-[#fff8f9] has-[:checked]:shadow-[0_8px_22px_rgba(110,31,48,0.12)]">
+                            <input 
+                                type="radio" 
+                                name="Menu_choisi" 
+                                value="Duo de saumon et crevettes, risotto" 
+                                required 
+                                class="peer sr-only"
+                            >
+                            <span class="mt-0.5 flex-shrink-0 w-5 h-5 rounded-full border-2 border-or/70 flex items-center justify-center peer-checked:border-bordeaux transition-colors">
+                                <span class="radio-dot w-2.5 h-2.5 rounded-full bg-bordeaux opacity-0 transition-opacity"></span>
+                            </span>
+                            <div class="flex-1 min-w-0">
+                                <div class="flex items-center justify-between gap-2 mb-1">
+                                    <span class="text-[11px] font-medium uppercase tracking-[0.16em] text-or">Option II</span>
+                                    <span class="text-[11px] text-[#7c6a66]">Mer</span>
+                                </div>
+                                <span class="block text-sm sm:text-[15px] font-normal text-[#2e2426] leading-snug">
+                                    Duo de saumon et crevettes, risotto
+                                </span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Question 3 : Allergies (facultatif) -->
+                <div class="space-y-2.5">
+                    <label for="allergies" class="block text-sm sm:text-base font-medium text-[#2e2426]">
+                        3. Avez-vous des allergies&nbsp;? <span class="text-xs font-normal text-[#7c6a66]">(facultatif)</span>
+                    </label>
+                    <input 
+                        type="text" 
+                        id="allergies" 
+                        name="Allergies" 
+                        placeholder="Ex. arachides, lactose, aucune..."
+                        class="w-full px-4 py-3.5 rounded-xl bg-ivoire border border-champagne text-[#2e2426] placeholder-[#9c8c84] focus:outline-none focus:bg-white focus:border-bordeaux focus:ring-2 focus:ring-bordeaux/15 transition-all duration-200"
+                    >
+                </div>
+
+                <!-- Zone d'erreur -->
+                <div id="error-message" class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-red-800 text-sm text-center"></div>
+
+                <!-- Bouton d'envoi + lien d'infos -->
+                <div class="pt-2 space-y-4">
+                    <button 
+                        type="submit" 
+                        id="submit-btn"
+                        class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-b from-[#7d2438] to-bordeaux hover:from-[#8d2b41] hover:to-bordeaux-hover active:scale-[0.99] text-[#fffdf9] font-medium tracking-wide shadow-[0_8px_20px_rgba(110,31,48,0.24)] border border-or/35 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer"
+                    >
+                        <span id="btn-text">Envoyer ma réponse</span>
+                        <svg id="btn-spinner" class="hidden animate-spin h-5 w-5 text-[#fffdf9]" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                        </svg>
+                    </button>
+
+                    <p class="text-center text-xs sm:text-sm text-[#6b5958] font-light">
+                        Tu trouveras toutes les informations nécessaires 
+                        <a href="https://exemple.fr/infos-mariage" target="_blank" rel="noopener noreferrer" class="text-bordeaux font-medium underline decoration-or/70 underline-offset-4 hover:decoration-bordeaux transition-colors">
+                            en cliquant ici
+                        </a>
+                    </p>
+                </div>
+            </form>
+
+            <!-- Message de confirmation après envoi -->
+            <div id="success-message" class="hidden text-center py-6 space-y-4">
+                <div class="w-14 h-14 rounded-full bg-bordeaux-light text-bordeaux border border-or/30 flex items-center justify-center mx-auto">
+                    <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                </div>
+                <h2 class="font-script text-4xl text-[#2b1d20]">Merci beaucoup !</h2>
+                <p class="text-[#5c484c] text-sm sm:text-base leading-relaxed">
+                    Votre réponse a bien été enregistrée.<br>
+                    Nous avons hâte de célébrer ce jour avec vous !
+                </p>
+                <div class="pt-4">
+                    <button 
+                        type="button" 
+                        id="reset-btn"
+                        class="text-xs text-bordeaux hover:underline cursor-pointer"
+                    >
+                        Envoyer une autre réponse
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Bas de page : Crédit + Lys en dessin sobre -->
+    <div class="w-full mt-10 relative">
+        <footer class="text-center pb-3 px-4 text-xs text-[#786662] relative z-10">
+            <span>Frédérike et Romain • 17/07/2027 • </span>
+            <a 
+                href="https://wa.me/33783909121" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                class="text-bordeaux hover:text-bordeaux-hover underline decoration-or/70 underline-offset-2 transition-colors"
+            >
+                Signaler une erreur
+            </a>
+        </footer>
+
+        <!-- Lys dessinés de façon sobre en bas de page -->
+        <div class="w-full overflow-hidden leading-none pointer-events-none select-none" aria-hidden="true">
+            <svg class="w-full h-24 sm:h-28 md:h-32" viewBox="0 0 1440 130" preserveAspectRatio="xMidYMax slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 112 Q360 98 720 110 T1440 106 L1440 130 L0 130 Z" fill="#efe4d6" />
+
+                <!-- Lys gauche -->
+                <g transform="translate(220, 26)" stroke="#6e1f30" stroke-width="1.3" stroke-opacity="0.58" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M0 104 C-4 76 -2 50 0 34" stroke="#7c8778" />
+                    <path d="M-2 78 C-26 68 -36 52 -42 38 C-24 44 -10 56 -2 78 Z" stroke="#7c8778" fill="#fffdf9" />
+                    <path d="M0 72 C24 62 36 46 42 32 C22 38 8 52 0 72 Z" stroke="#7c8778" fill="#fffdf9" />
+                    <path d="M0 34 C-14 20 -18 4 0 0 C18 4 14 20 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 34 C-20 30 -34 18 -38 8 C-22 6 -10 16 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 34 C20 30 34 18 38 8 C22 6 10 16 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 34 C-16 42 -26 42 -32 34 C-20 26 -10 26 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 34 C16 42 26 42 32 34 C20 26 10 26 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 30 C-4 18 -6 14 -8 12" />
+                    <path d="M0 30 C4 18 6 14 8 12" />
+                    <path d="M0 30 L0 10" />
+                    <circle cx="-8" cy="12" r="1.5" fill="#b89456" stroke="none" />
+                    <circle cx="8" cy="12" r="1.5" fill="#b89456" stroke="none" />
+                    <circle cx="0" cy="10" r="1.5" fill="#b89456" stroke="none" />
+                </g>
+
+                <!-- Petit lys centre-gauche -->
+                <g transform="translate(500, 44) scale(0.78)" stroke="#6e1f30" stroke-width="1.4" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M0 112 C4 82 2 52 0 34" stroke="#7c8778" />
+                    <path d="M2 74 C-22 64 -32 48 -36 36 C-20 42 -8 54 2 74 Z" stroke="#7c8778" fill="#fffdf9" />
+                    <path d="M0 34 C-14 20 -18 4 0 0 C18 4 14 20 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 34 C-20 30 -34 18 -38 8 C-22 6 -10 16 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 34 C20 30 34 18 38 8 C22 6 10 16 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 30 C-4 18 -6 14 -8 12" />
+                    <path d="M0 30 C4 18 6 14 8 12" />
+                    <circle cx="-8" cy="12" r="1.6" fill="#b89456" stroke="none" />
+                    <circle cx="8" cy="12" r="1.6" fill="#b89456" stroke="none" />
+                </g>
+
+                <!-- Petit lys centre-droit -->
+                <g transform="translate(940, 42) scale(0.8)" stroke="#6e1f30" stroke-width="1.4" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M0 114 C-3 84 -1 54 0 34" stroke="#7c8778" />
+                    <path d="M0 74 C22 64 32 48 36 36 C20 42 8 54 0 74 Z" stroke="#7c8778" fill="#fffdf9" />
+                    <path d="M0 34 C-14 20 -18 4 0 0 C18 4 14 20 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 34 C-20 30 -34 18 -38 8 C-22 6 -10 16 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 34 C20 30 34 18 38 8 C22 6 10 16 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 30 C-4 18 -6 14 -8 12" />
+                    <path d="M0 30 C4 18 6 14 8 12" />
+                    <circle cx="-8" cy="12" r="1.6" fill="#b89456" stroke="none" />
+                    <circle cx="8" cy="12" r="1.6" fill="#b89456" stroke="none" />
+                </g>
+
+                <!-- Lys droit -->
+                <g transform="translate(1220, 24)" stroke="#6e1f30" stroke-width="1.3" stroke-opacity="0.58" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M0 106 C4 78 2 52 0 34" stroke="#7c8778" />
+                    <path d="M2 80 C26 70 36 54 42 40 C24 46 10 58 2 80 Z" stroke="#7c8778" fill="#fffdf9" />
+                    <path d="M0 74 C-24 64 -36 48 -42 34 C-22 40 -8 54 0 74 Z" stroke="#7c8778" fill="#fffdf9" />
+                    <path d="M0 34 C-14 20 -18 4 0 0 C18 4 14 20 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 34 C-20 30 -34 18 -38 8 C-22 6 -10 16 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 34 C20 30 34 18 38 8 C22 6 10 16 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 34 C-16 42 -26 42 -32 34 C-20 26 -10 26 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 34 C16 42 26 42 32 34 C20 26 10 26 0 34 Z" fill="#fffdf9" />
+                    <path d="M0 30 C-4 18 -6 14 -8 12" />
+                    <path d="M0 30 C4 18 6 14 8 12" />
+                    <path d="M0 30 L0 10" />
+                    <circle cx="-8" cy="12" r="1.5" fill="#b89456" stroke="none" />
+                    <circle cx="8" cy="12" r="1.5" fill="#b89456" stroke="none" />
+                    <circle cx="0" cy="10" r="1.5" fill="#b89456" stroke="none" />
+                </g>
+
+                <!-- Bourgeon central -->
+                <g stroke="#7c8778" stroke-width="1.2" stroke-opacity="0.5" fill="#fffdf9" stroke-linecap="round">
+                    <path d="M720 120 L720 82" />
+                    <path d="M720 84 C713 76 714 64 720 58 C726 64 727 76 720 84 Z" stroke="#6e1f30" stroke-opacity="0.5" />
+                </g>
+            </svg>
+        </div>
+    </div>
+
+    <!-- Script d'envoi vers Web3Forms -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('rsvp-form');
+            const submitBtn = document.getElementById('submit-btn');
+            const btnText = document.getElementById('btn-text');
+            const btnSpinner = document.getElementById('btn-spinner');
+            const errorMessage = document.getElementById('error-message');
+            const successMessage = document.getElementById('success-message');
+            const resetBtn = document.getElementById('reset-btn');
+
+            const radioInputs = document.querySelectorAll('input[type="radio"][name="Menu_choisi"]');
+            radioInputs.forEach(radio => {
+                radio.addEventListener('change', () => {
+                    radioInputs.forEach(r => {
+                        const dot = r.parentElement.querySelector('.radio-dot');
+                        if (r.checked) {
+                            dot.classList.remove('opacity-0');
+                            dot.classList.add('opacity-100');
+                        } else {
+                            dot.classList.remove('opacity-100');
+                            dot.classList.add('opacity-0');
+                        }
+                    });
+                });
+            });
+
+            form.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                errorMessage.classList.add('hidden');
+
+                submitBtn.disabled = true;
+                btnText.textContent = 'Envoi en cours...';
+                btnSpinner.classList.remove('hidden');
+
+                try {
+                    const formData = new FormData(form);
+                    const object = Object.fromEntries(formData);
+                    const json = JSON.stringify(object);
+
+                    const response = await fetch('https://api.web3forms.com/submit', {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Accept': 'application/json'
+                        },
+                        body: json
+                    });
+
+                    const result = await response.json();
+
+                    if (response.status === 200 && result.success) {
+                        form.classList.add('hidden');
+                        successMessage.classList.remove('hidden');
+                    } else {
+                        throw new Error(result.message || 'Une erreur est survenue lors de l\'envoi.');
+                    }
+                } catch (error) {
+                    errorMessage.textContent = 'Impossible d\'envoyer la réponse pour le moment : ' + error.message;
+                    errorMessage.classList.remove('hidden');
+                } finally {
+                    submitBtn.disabled = false;
+                    btnText.textContent = 'Envoyer ma réponse';
+                    btnSpinner.classList.add('hidden');
+                }
+            });
+
+            resetBtn.addEventListener('click', () => {
+                form.reset();
+                radioInputs.forEach(r => {
+                    const dot = r.parentElement.querySelector('.radio-dot');
+                    dot.classList.remove('opacity-100');
+                    dot.classList.add('opacity-0');
+                });
+                successMessage.classList.add('hidden');
+                form.classList.remove('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
